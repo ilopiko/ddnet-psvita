@@ -1,20 +1,16 @@
-# DDNet (DDraceNetwork) — PS Vita Port
+# DDNet for PS Vita
 
-Hello everyone! This is a native port of **DDraceNetwork (DDNet)** for the **PlayStation Vita**.
+A port of **DDraceNetwork (DDNet)** for the **PlayStation Vita**. 
 
-The game runs natively on the console just like the PC version, supporting online servers, maps, and core gameplay mechanics.
+The game runs natively on the console with online multiplayer support, custom maps, and standard gameplay mechanics.
 
-## Features
-* Native PS Vita port (no PC streaming required)
-* Full gameplay similar to the PC version
-* Online multiplayer support
+## How to install
+1. Grab the latest `DDNet-PSVita-ilopiko.vpk` from the **Releases** page.
+2. Copy the `.vpk` to your PS Vita using VitaShell (via USB or FTP).
+3. Install it in VitaShell and launch from the LiveArea.
 
-## Installation
-1. Download the latest `DDNet-PSVita-ilopiko.vpk` from the **Releases** tab on the right.
-2. Transfer the `.vpk` file to your PS Vita via USB or FTP (using VitaShell).
-3. Install the `.vpk` through VitaShell and launch the game from LiveArea.
-
-## Credits
-* Original game by the **DDNet Team**
-* PS Vita port by **ilopiko**
-
+## Credits & Licenses
+* Original game: **DDNet Team**
+* Graphics & shaders: [vitaGL](https://github.com) and [vitaShaRK](https://github.com) by **Rinnegatamante** (LGPL-3.0)
+* Vita port: **ilopiko** (made with AI help just to play DDNet on Vita and share it with others)
+* 

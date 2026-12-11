@@ -13,4 +13,3 @@ The game runs natively on the console with online multiplayer support, custom ma
 * Original game: **DDNet Team**
 * Graphics & shaders: [vitaGL](https://github.com) and [vitaShaRK](https://github.com) by **Rinnegatamante** (LGPL-3.0)
 * Vita port: **ilopiko** (made with AI help just to play DDNet on Vita and share it with others)
-* 

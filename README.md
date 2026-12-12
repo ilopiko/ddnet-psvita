@@ -27,4 +27,4 @@ The game runs at the console's native resolution (960×544) with full online mul
 ## Credits & Licenses
 * **Original game:** [DDNet Team](https://ddnet.org)
 * **Graphics & shaders:** [vitaGL](https://github.com) and [vitaShaRK](https://github.com) by **Rinnegatamante** (LGPL-3.0)
-* **PS Vita port:** **ilopiko** *(made with AI assistance to bring DDNet to PS Vita and share it with the community)*
+* **PS Vita port:** **ilopiko** *(made with AI)*

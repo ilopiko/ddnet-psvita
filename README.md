@@ -6,9 +6,11 @@ The game runs at the console's native resolution (960×544) with full online mul
 
 ## Screenshots
 
-| LiveArea | Main Menu | Gameplay |
-| :---: | :---: | :---: |
-| ![LiveArea](livearea.png) | ![Main Menu](menu.png) | ![Gameplay](gameplay.png) |
+![LiveArea](livearea.png)
+
+![Main Menu](menu.png)
+
+![Gameplay](gameplay.png)
 
 ## Features
 * Native 960×544 resolution powered by **vitaGL**.
